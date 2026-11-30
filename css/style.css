@@ -1804,3 +1804,98 @@ textarea {
     margin: 0 auto;
   }
 }
+/* ---------- Széchenyi Terv Plusz kedvezményezetti infoblokk ---------- */
+.szechenyi-infoblokk {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 5;
+  display: block;
+  width: 340px;
+  background: #ffffff;
+  line-height: 0;
+  box-shadow: var(--shadow-lg);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.szechenyi-infoblokk img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.szechenyi-infoblokk:hover {
+  box-shadow: 0 10px 44px rgba(15, 26, 43, 0.28);
+}
+
+@media (max-width: 1360px) {
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .szechenyi-infoblokk {
+    position: relative;
+    width: 100%;
+    box-shadow: none;
+    border-bottom: 1px solid var(--grey-200);
+  }
+
+  .szechenyi-infoblokk img {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
+
+/* ---------- Pályázatok oldal ---------- */
+.palyazat-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid var(--grey-200);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.palyazat-card .palyazat-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--grey-200);
+}
+
+.palyazat-body {
+  padding: 40px 48px 44px;
+}
+
+.palyazat-body h2 {
+  font-size: 1.6rem;
+  color: var(--black);
+  margin-bottom: 24px;
+}
+
+.palyazat-body p {
+  color: var(--grey-600);
+  line-height: 1.75;
+  margin-bottom: 18px;
+}
+
+
+.palyazat-contact {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--grey-200);
+  color: var(--grey-600);
+  line-height: 1.7;
+}
+
+.palyazat-contact a {
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .palyazat-body {
+    padding: 28px 22px 32px;
+  }
+}
